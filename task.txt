@@ -1,0 +1,18 @@
+اسم المهمة: Laravel_UpdateExpiredVisits
+---------------------------------------------------
+
+C:\Users\saadb\OneDrive\سطح المكتب\Abu Judi
+------------------------------------------------
+
+في خانة Program/script اكتب مسار ملف الـ php.exe (مثلاً):
+C:\xampp\php\php.exe
+--------------------------------------------
+في خانة Add arguments (optional) اكتب:
+
+ artisan visits:check-expired
+---------------------------------------------
+في خانة Start in (optional) اكتب مسار مجلد مشروع Laravel بدون علامة الاقتباس:
+C:\Users\saadb\OneDrive\سطح المكتب\Abu Judi
+---------------------------------------------------------------
+
+
